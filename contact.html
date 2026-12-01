@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - H&amp;T Furniture</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <script src="contact.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">H&amp;T <span>FURNITURE</span></a>
+      <button
+        class="menu-button"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="collection.html">Collection</a>
+        <a class="current" href="contact.html">Contact</a>
+        <span class="account-links">
+          <a href="login.html">Login</a>
+          <a class="register-link" href="register.html">Register</a>
+        </span>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro content-width">
+        <a class="button" href="products.html">← Back to Products</a>
+        <p class="eyebrow dark">GET IN TOUCH</p>
+        <h1>Contact <em>us</em></h1>
+        <p>
+          Tell us what you are looking for and our team will get back to you.
+        </p>
+      </section>
+
+      <section class="contact-layout content-width" aria-label="Contact">
+        <aside class="contact-product" id="contact-product" hidden>
+          <img id="cp-img" src="" alt="" />
+          <div class="contact-product-info">
+            <p class="eyebrow dark" id="cp-category"></p>
+            <h2 id="cp-name"></h2>
+            <p id="cp-meta" class="product-meta"></p>
+            <p id="cp-price" class="contact-price"></p>
+          </div>
+        </aside>
+
+        <form class="contact-form" id="contact-form">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button class="button" type="submit">Send message</button>
+        </form>
+
+        <p class="form-success" id="form-success" hidden>
+          Thank you! We received your message and will reply soon.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <section class="footer-brand">
+          <a class="logo" href="index.html">H&amp;T <span>FURNITURE</span></a>
+          <p>Furniture for the way you live.</p>
+        </section>
+        <section class="footer-contact" aria-labelledby="footer-contact-title">
+          <h2 id="footer-contact-title">Contact</h2>
+          <a href="mailto:HTfurniture@gmail.com">HTfurniture@gmail.com</a>
+          <a href="tel:+38345560790">+383 45 560 790</a>
+        </section>
+        <section
+          class="footer-location"
+          aria-labelledby="footer-location-title"
+        >
+          <h2 id="footer-location-title">Visit us</h2>
+          <p>Pristina, Kosovo</p>
+        </section>
+        <nav class="footer-social" aria-label="Follow H&amp;T Furniture">
+          <h2>Follow us</h2>
+          <a
+            href="https://www.instagram.com/htfurniture/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://www.facebook.com/htfurniture/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a
+          >
+        </nav>
+        <small class="footer-copy">© 2026 H&amp;T Furniture</small>
+      </div>
+    </footer>
+  </body>
+</html>

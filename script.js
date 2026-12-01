@@ -93,4 +93,100 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const params = new URLSearchParams(window.location.search);
   filterProducts(params.get("category") || "all");
+
+  const prices = {
+    "The Maison Sofa": 890,
+    "The Haven Sofa": 760,
+    "The Oslo Sofa": 1190,
+    "The Sora Sofa": 640,
+    "The Tessa Sofa": 720,
+    "The Uri Sofa": 980,
+    "The Vale Sofa": 1150,
+    "The Wilo Sofa": 680,
+    "The Xara Sofa": 590,
+    "The Yuna Sofa": 810,
+    "The Zeno Sofa": 1050,
+    "The Luna Bed": 780,
+    "The Alma Bed": 820,
+    "The Fern Bed": 560,
+    "The Mara Bed": 690,
+    "The Aurora Bed": 650,
+    "The Bella Bed": 540,
+    "The Cleo Bed": 880,
+    "The Dara Bed": 720,
+    "The Elio Bed": 580,
+    "The Fiora Bed": 910,
+    "The Gaia Bed": 760,
+    "The Hana Bed": 600,
+    "The Iris Bed": 840,
+    "The Jora Bed": 700,
+    "The Kira Bed": 570,
+    "The Lia Bed": 860,
+    "The Mila Bed": 740,
+    "The Neva Bed": 620,
+    "The Noma Side Table": 180,
+    "The Alba Table": 420,
+    "The Brio Table": 650,
+    "The Coda Table": 380,
+    "The Dune Table": 460,
+    "The Ember Table": 240,
+    "The Faro Table": 720,
+    "The Glen Table": 260,
+    "The Halo Table": 390,
+    "The Iva Table": 880,
+    "The Juno Table": 150,
+    "The Kora Table": 440,
+    "The Lume Table": 410,
+    "The Olen Sideboard": 710,
+    "The Selma Shelf": 340,
+  };
+
+  productCards.forEach((card) => {
+    const name = card.querySelector("h3").textContent.trim();
+    const link = card.querySelector(".text-link");
+    const data = new URLSearchParams({
+      product: name,
+      category: card.dataset.category,
+      meta: card.querySelector(".product-meta").textContent.trim(),
+      img: card.querySelector("img").getAttribute("src"),
+      price: prices[name] || "",
+    });
+    link.href = "contact.html?" + data.toString();
+  });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const query = new URLSearchParams(window.location.search);
+  const product = query.get("product");
+  const img = query.get("img");
+
+  if (product) {
+    document.getElementById("cp-name").textContent = product;
+    document.getElementById("cp-category").textContent = (
+      query.get("category") || ""
+    ).toUpperCase();
+    document.getElementById("cp-meta").textContent = query.get("meta") || "";
+
+    const price = query.get("price");
+    document.getElementById("cp-price").textContent = price ? "€" + price : "";
+
+    const photo = document.getElementById("cp-img");
+    if (img && /^images\/[\w.-]+$/.test(img)) {
+      photo.src = img;
+      photo.alt = product;
+    }
+
+    document.getElementById("message").value =
+      "Hello, I am interested in " +
+      product +
+      ". Please send me more information.";
+    document.getElementById("contact-product").hidden = false;
+  }
+
+  const form = document.getElementById("contact-form");
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    form.hidden = true;
+    document.getElementById("form-success").hidden = false;
+  });
 });
