@@ -5,7 +5,7 @@
   --dark: #211e1a;
   --panel: #2d2823;
   --line: #524a40;
-  --serif: "Cormorant Garamond", Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: Arial, Helvetica, sans-serif;
 }
 
@@ -155,14 +155,14 @@ h2 em {
   height: 630px;
   min-height: 500px;
   padding: 50px 11%;
-  background-image: url("images/hyrja.jpg");
+  background-image: url('images/hyrja.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .hero::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -234,15 +234,15 @@ h2 em {
 }
 
 .living-card {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .dining-card {
-  background-image: url("images/Dining-room.jpg");
+  background-image: url('images/Dining-room.jpg');
 }
 
 .category-card::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -413,19 +413,19 @@ h2 em {
 }
 
 .home-slide-one {
-  background-image: url("images/slider1.jpg");
+  background-image: url('images/slider1.jpg');
 }
 
 .home-slide-two {
-  background-image: url("images/slider2.jpg");
+  background-image: url('images/slider2.jpg');
 }
 
 .home-slide-three {
-  background-image: url("images/sofa-maison.jpg");
+  background-image: url('images/sofa-maison.jpg');
 }
 
 .slide::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg, rgba(15, 13, 11, 0.75), transparent 70%);
@@ -523,19 +523,19 @@ h2 em {
 }
 
 .sofa-card {
-  background-image: url("images/sofa-haven.jpg");
+  background-image: url('images/sofa-haven.jpg');
 }
 
 .bed-card {
-  background-image: url("images/bed-luna.jpg");
+  background-image: url('images/bed-luna.jpg');
 }
 
 .table-card {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-card {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .category-card span,
@@ -865,7 +865,7 @@ h2 em {
 .collection-photo {
   flex: 1;
   min-height: 430px;
-  background: url("images/collection.jpg") center / cover no-repeat;
+  background: url('images/collection.jpg') center / cover no-repeat;
 }
 
 .shop-collections {
@@ -901,7 +901,7 @@ h2 em {
     rgba(15, 13, 11, 0.82),
     rgba(15, 13, 11, 0.08) 85%
   );
-  content: "";
+  content: '';
 }
 
 .collection-tile span,
@@ -927,23 +927,23 @@ h2 em {
 }
 
 .all-tile {
-  background-image: url("images/table5.jpg");
+  background-image: url('images/table5.jpg');
 }
 
 .sofa-tile {
-  background-image: url("images/sofa5.jpg");
+  background-image: url('images/sofa5.jpg');
 }
 
 .bed-tile {
-  background-image: url("images/bed4.jpg");
+  background-image: url('images/bed4.jpg');
 }
 
 .table-tile {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-tile {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .room-stories {
@@ -1114,4 +1114,168 @@ h2 em {
 
 .contact-form .button {
   margin-top: 22px;
+}
+
+/* Login page */
+.account-layout {
+  display: flex;
+  min-height: 610px;
+}
+
+.account-photo {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 55%;
+  min-height: 610px;
+  padding: 45px;
+  background-position: center;
+  background-size: cover;
+}
+
+.login-photo {
+  background-image: url('images/bed12.jpg');
+}
+
+.account-photo::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(17, 15, 13, 0.75),
+    rgba(17, 15, 13, 0.2)
+  );
+  content: '';
+}
+
+.account-photo p {
+  position: relative;
+  z-index: 1;
+  font: 34px/1.15 var(--serif);
+}
+
+.account-panel {
+  width: 45%;
+  max-width: none;
+  margin: auto;
+  padding: 55px 6%;
+}
+
+.account-panel h1 {
+  margin-bottom: 9px;
+  font-size: 40px;
+}
+
+.account-panel > p:not(.eyebrow) {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-form > label:not(.check-row) {
+  font-size: 12px;
+}
+
+.account-form input:not([type='checkbox']) {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: #26221e;
+  color: var(--ink);
+}
+
+.password-wrap {
+  position: relative;
+  display: flex;
+}
+
+.password-wrap input {
+  padding-right: 65px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.check-row input {
+  accent-color: var(--gold);
+}
+
+.full-button {
+  width: 100%;
+}
+
+.switch-account {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.switch-account a {
+  color: var(--gold);
+}
+
+.form-status {
+  min-height: 20px;
+  color: var(--gold);
+  font-size: 11px;
+}
+
+@media (max-width: 850px) {
+  .account-photo {
+    width: 50%;
+  }
+
+  .account-panel {
+    width: 50%;
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+}
+
+@media (max-width: 620px) {
+  .account-layout {
+    flex-direction: column;
+  }
+
+  .account-photo {
+    width: 100%;
+    min-height: 300px;
+    padding: 25px 8%;
+  }
+
+  .account-photo p {
+    font-size: 28px;
+  }
+
+  .account-panel {
+    width: 100%;
+    padding: 42px 8% 50px;
+  }
+
+  .account-panel h1 {
+    font-size: 34px;
+  }
 }
