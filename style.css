@@ -5,7 +5,7 @@
   --dark: #211e1a;
   --panel: #2d2823;
   --line: #524a40;
-  --serif: 'Cormorant Garamond', Georgia, serif;
+  --serif: "Cormorant Garamond", Georgia, serif;
   --sans: Arial, Helvetica, sans-serif;
 }
 
@@ -155,14 +155,14 @@ h2 em {
   height: 630px;
   min-height: 500px;
   padding: 50px 11%;
-  background-image: url('images/hyrja.jpg');
+  background-image: url("images/hyrja.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .hero::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -234,15 +234,15 @@ h2 em {
 }
 
 .living-card {
-  background-image: url('images/Living-room.jpg');
+  background-image: url("images/Living-room.jpg");
 }
 
 .dining-card {
-  background-image: url('images/Dining-room.jpg');
+  background-image: url("images/Dining-room.jpg");
 }
 
 .category-card::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -413,19 +413,19 @@ h2 em {
 }
 
 .home-slide-one {
-  background-image: url('images/slider1.jpg');
+  background-image: url("images/slider1.jpg");
 }
 
 .home-slide-two {
-  background-image: url('images/slider2.jpg');
+  background-image: url("images/slider2.jpg");
 }
 
 .home-slide-three {
-  background-image: url('images/sofa-maison.jpg');
+  background-image: url("images/sofa-maison.jpg");
 }
 
 .slide::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg, rgba(15, 13, 11, 0.75), transparent 70%);
@@ -523,19 +523,19 @@ h2 em {
 }
 
 .sofa-card {
-  background-image: url('images/sofa-haven.jpg');
+  background-image: url("images/sofa-haven.jpg");
 }
 
 .bed-card {
-  background-image: url('images/bed-luna.jpg');
+  background-image: url("images/bed-luna.jpg");
 }
 
 .table-card {
-  background-image: url('images/table-noma.jpg');
+  background-image: url("images/table-noma.jpg");
 }
 
 .storage-card {
-  background-image: url('images/Living-room.jpg');
+  background-image: url("images/Living-room.jpg");
 }
 
 .category-card span,
@@ -865,7 +865,7 @@ h2 em {
 .collection-photo {
   flex: 1;
   min-height: 430px;
-  background: url('images/collection.jpg') center / cover no-repeat;
+  background: url("images/collection.jpg") center / cover no-repeat;
 }
 
 .shop-collections {
@@ -901,7 +901,7 @@ h2 em {
     rgba(15, 13, 11, 0.82),
     rgba(15, 13, 11, 0.08) 85%
   );
-  content: '';
+  content: "";
 }
 
 .collection-tile span,
@@ -927,23 +927,23 @@ h2 em {
 }
 
 .all-tile {
-  background-image: url('images/table5.jpg');
+  background-image: url("images/table5.jpg");
 }
 
 .sofa-tile {
-  background-image: url('images/sofa5.jpg');
+  background-image: url("images/sofa5.jpg");
 }
 
 .bed-tile {
-  background-image: url('images/bed4.jpg');
+  background-image: url("images/bed4.jpg");
 }
 
 .table-tile {
-  background-image: url('images/table-noma.jpg');
+  background-image: url("images/table-noma.jpg");
 }
 
 .storage-tile {
-  background-image: url('images/Living-room.jpg');
+  background-image: url("images/Living-room.jpg");
 }
 
 .room-stories {
@@ -1134,7 +1134,7 @@ h2 em {
 }
 
 .login-photo {
-  background-image: url('images/bed12.jpg');
+  background-image: url("images/bed12.jpg");
 }
 
 .account-photo::before {
@@ -1145,7 +1145,7 @@ h2 em {
     rgba(17, 15, 13, 0.75),
     rgba(17, 15, 13, 0.2)
   );
-  content: '';
+  content: "";
 }
 
 .account-photo p {
@@ -1182,7 +1182,7 @@ h2 em {
   font-size: 12px;
 }
 
-.account-form input:not([type='checkbox']) {
+.account-form input:not([type="checkbox"]) {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--line);
@@ -1278,4 +1278,82 @@ h2 em {
   .account-panel h1 {
     font-size: 34px;
   }
+}
+
+/* ===== REGISTER PAGE ===== */
+.auth-section {
+  max-width: 520px;
+  padding: 60px 0 80px;
+}
+
+.auth-intro {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.auth-form label {
+  display: block;
+  margin: 16px 0 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.auth-form input:focus {
+  border-color: var(--gold);
+  outline: none;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 70px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  border: 0;
+  background: none;
+  color: var(--gold);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.auth-form .checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-error {
+  min-height: 22px;
+  margin: 12px 0;
+  color: #e08a7a;
+  font-size: 13px;
+}
+
+.auth-form .button {
+  width: 100%;
+  justify-content: center;
+}
+
+.auth-switch {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 13px;
 }
