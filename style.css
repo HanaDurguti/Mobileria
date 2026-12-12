@@ -5,7 +5,7 @@
   --dark: #211e1a;
   --panel: #2d2823;
   --line: #524a40;
-  --serif: "Cormorant Garamond", Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: Arial, Helvetica, sans-serif;
 }
 
@@ -155,14 +155,14 @@ h2 em {
   height: 630px;
   min-height: 500px;
   padding: 50px 11%;
-  background-image: url("images/hyrja.jpg");
+  background-image: url('images/hyrja.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .hero::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -217,8 +217,8 @@ h2 em {
 
 .home-categories {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
-  padding-bottom: 85px;
 }
 
 .category-card {
@@ -234,15 +234,15 @@ h2 em {
 }
 
 .living-card {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .dining-card {
-  background-image: url("images/Dining-room.jpg");
+  background-image: url('images/Dining-room.jpg');
 }
 
 .category-card::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -264,7 +264,7 @@ h2 em {
 }
 
 .category-card span {
-  color: var(--dark);
+  color: var(--ink);
   font-size: 9px;
   letter-spacing: 1.5px;
 }
@@ -273,7 +273,7 @@ h2 em {
   display: flex;
   justify-content: space-between;
   font: 26px var(--serif);
-  color: var(--dark);
+  color: var(--ink);
 }
 
 .home-note {
@@ -384,10 +384,6 @@ h2 em {
 }
 
 .home-slider .section-heading {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px;
   margin-bottom: 22px;
 }
 
@@ -413,19 +409,19 @@ h2 em {
 }
 
 .home-slide-one {
-  background-image: url("images/slider1.jpg");
+  background-image: url('images/slider1.jpg');
 }
 
 .home-slide-two {
-  background-image: url("images/slider2.jpg");
+  background-image: url('images/slider2.jpg');
 }
 
 .home-slide-three {
-  background-image: url("images/sofa-maison.jpg");
+  background-image: url('images/sofa-maison.jpg');
 }
 
 .slide::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg, rgba(15, 13, 11, 0.75), transparent 70%);
@@ -512,35 +508,25 @@ h2 em {
   margin-bottom: 24px;
 }
 
-.home-categories {
-  flex-wrap: wrap;
-  padding-bottom: 0;
-}
-
 .home-categories .category-card {
   flex: 1 1 220px;
   height: 300px;
 }
 
 .sofa-card {
-  background-image: url("images/sofa-haven.jpg");
+  background-image: url('images/sofa-haven.jpg');
 }
 
 .bed-card {
-  background-image: url("images/bed-luna.jpg");
+  background-image: url('images/bed-luna.jpg');
 }
 
 .table-card {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-card {
-  background-image: url("images/Living-room.jpg");
-}
-
-.category-card span,
-.category-card strong {
-  color: var(--ink);
+  background-image: url('images/Living-room.jpg');
 }
 
 .discover-section {
@@ -644,9 +630,10 @@ h2 em {
     padding-bottom: 58px;
   }
 
-  .category-card {
+  .home-categories .category-card {
     flex: none;
-    height: 280px;
+    flex-basis: 100%;
+    height: 260px;
   }
 
   .home-note {
@@ -684,13 +671,9 @@ h2 em {
   }
 
   .benefits,
-  .discover-grid {
+  .discover-grid,
+  .story-grid {
     flex-direction: column;
-  }
-
-  .home-categories .category-card {
-    flex-basis: 100%;
-    height: 260px;
   }
 
   .discover-card {
@@ -865,7 +848,7 @@ h2 em {
 .collection-photo {
   flex: 1;
   min-height: 430px;
-  background: url("images/collection.jpg") center / cover no-repeat;
+  background: url('images/collection.jpg') center / cover no-repeat;
 }
 
 .shop-collections {
@@ -901,7 +884,7 @@ h2 em {
     rgba(15, 13, 11, 0.82),
     rgba(15, 13, 11, 0.08) 85%
   );
-  content: "";
+  content: '';
 }
 
 .collection-tile span,
@@ -927,23 +910,23 @@ h2 em {
 }
 
 .all-tile {
-  background-image: url("images/table5.jpg");
+  background-image: url('images/table5.jpg');
 }
 
 .sofa-tile {
-  background-image: url("images/sofa5.jpg");
+  background-image: url('images/sofa5.jpg');
 }
 
 .bed-tile {
-  background-image: url("images/bed4.jpg");
+  background-image: url('images/bed4.jpg');
 }
 
 .table-tile {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-tile {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .room-stories {
@@ -1134,7 +1117,7 @@ h2 em {
 }
 
 .login-photo {
-  background-image: url("images/bed12.jpg");
+  background-image: url('images/bed12.jpg');
 }
 
 .account-photo::before {
@@ -1145,7 +1128,7 @@ h2 em {
     rgba(17, 15, 13, 0.75),
     rgba(17, 15, 13, 0.2)
   );
-  content: "";
+  content: '';
 }
 
 .account-photo p {
@@ -1182,7 +1165,7 @@ h2 em {
   font-size: 12px;
 }
 
-.account-form input:not([type="checkbox"]) {
+.account-form input:not([type='checkbox']) {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--line);
@@ -1299,9 +1282,9 @@ h2 em {
   font-size: 12px;
 }
 
-.auth-form input[type="text"],
-.auth-form input[type="email"],
-.auth-form input[type="password"] {
+.auth-form input[type='text'],
+.auth-form input[type='email'],
+.auth-form input[type='password'] {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--line);
