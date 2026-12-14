@@ -24,10 +24,16 @@
         <a href="products.html">Products</a>
         <a href="collection.html">Collection</a>
         <a class="current" href="contact.html">Contact</a>
-        <span class="account-links">
+        <div class="header-actions">
           <a href="login.html">Login</a>
           <a class="register-link" href="register.html">Register</a>
-        </span>
+          
+          <a href="cart.html" class="header-icon" title="Shopping Cart">
+            🛒 <span class="cart-count">0</span>
+          </a>
+          <a href="favorites.html" class="header-icon" title="Favorites"> ♡ </a>
+        </div
+       
       </nav>
     </header>
 
@@ -72,6 +78,34 @@
           Thank you! We received your message and will reply soon.
         </p>
       </section>
+      <section class="location-section content-width">
+        <div class="location-heading">
+          <p class="eyebrow dark">FIND OUR STORE</p>
+          <h2>Visit <em>us</em></h2>
+          <p>Find H&T Furniture at Agim Ramadani, Prishtina, Kosovo.</p>
+        </div>
+
+        <div class="location-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Agim%20Ramadani%20Prishtina%20Kosovo&output=embed"
+            width="100%"
+            height="400"
+            style="border: 0"
+            allowfullscreen
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+
+        <a
+          class="button"
+          href="https://www.google.com/maps/search/?api=1&query=Agim+Ramadani+Prishtina+Kosovo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Get directions →
+        </a>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -90,6 +124,7 @@
           aria-labelledby="footer-location-title"
         >
           <h2 id="footer-location-title">Visit us</h2>
+          <p>Agim Ramadani</p>
           <p>Pristina, Kosovo</p>
         </section>
         <nav class="footer-social" aria-label="Follow H&amp;T Furniture">
