@@ -5,7 +5,7 @@
   --dark: #211e1a;
   --panel: #2d2823;
   --line: #524a40;
-  --serif: "Cormorant Garamond", Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: Arial, Helvetica, sans-serif;
 }
 
@@ -155,14 +155,14 @@ h2 em {
   height: 630px;
   min-height: 500px;
   padding: 50px 11%;
-  background-image: url("images/hyrja.jpg");
+  background-image: url('images/hyrja.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .hero::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -234,15 +234,15 @@ h2 em {
 }
 
 .living-card {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .dining-card {
-  background-image: url("images/Dining-room.jpg");
+  background-image: url('images/Dining-room.jpg');
 }
 
 .category-card::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -409,19 +409,19 @@ h2 em {
 }
 
 .home-slide-one {
-  background-image: url("images/slider1.jpg");
+  background-image: url('images/slider1.jpg');
 }
 
 .home-slide-two {
-  background-image: url("images/slider2.jpg");
+  background-image: url('images/slider2.jpg');
 }
 
 .home-slide-three {
-  background-image: url("images/sofa-maison.jpg");
+  background-image: url('images/sofa-maison.jpg');
 }
 
 .slide::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg, rgba(15, 13, 11, 0.75), transparent 70%);
@@ -514,19 +514,19 @@ h2 em {
 }
 
 .sofa-card {
-  background-image: url("images/sofa-haven.jpg");
+  background-image: url('images/sofa-haven.jpg');
 }
 
 .bed-card {
-  background-image: url("images/bed-luna.jpg");
+  background-image: url('images/bed-luna.jpg');
 }
 
 .table-card {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-card {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .discover-section {
@@ -816,6 +816,153 @@ h2 em {
     flex-basis: calc(50% - 12px);
   }
 }
+
+#product-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--dark);
+  color: var(--ink);
+  overflow: auto;
+}
+
+#product-dialog::backdrop {
+  background: rgb(0 0 0 / 85%);
+}
+
+#product-dialog .dialog-close {
+  position: fixed;
+  z-index: 2;
+  top: 18px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#product-dialog .dialog-image {
+  display: block;
+  width: min(90vw, 900px);
+  height: 55vh;
+  margin: 30px auto 0;
+  object-fit: contain;
+  object-position: center center;
+}
+
+#product-dialog > .eyebrow,
+#product-dialog > h2,
+#product-dialog > p,
+#product-dialog > #dialog-options {
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 900px;
+}
+
+#product-dialog > .eyebrow {
+  margin-top: 28px;
+  color: var(--gold);
+}
+
+#product-dialog > h2 {
+  margin-top: 8px;
+  margin-bottom: 12px;
+  font-size: clamp(28px, 4vw, 44px);
+}
+
+#product-dialog > p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#product-dialog .dialog-price {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+#product-dialog #dialog-options {
+  padding-bottom: 30px;
+}
+
+#product-dialog .size-options {
+  margin-top: 18px;
+}
+
+#product-dialog .qty {
+  margin-top: 12px;
+}
+
+#product-dialog .add-cart {
+  max-width: 900px;
+  margin-top: 12px;
+}
+
+#product-dialog #cart-feedback {
+  color: var(--gold);
+}
+
+#product-dialog #dialog-image {
+  display: block !important;
+  position: static !important;
+  float: none !important;
+  width: min(90vw, 900px) !important;
+  height: 55vh !important;
+  margin: 20px auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+#product-dialog #dialog-image {
+  display: block;
+  width: min(92vw, 1100px);
+  height: 60vh;
+  margin: 56px auto 24px;
+  object-fit: contain;
+  object-position: center;
+}
+
+#product-dialog .back-to-products {
+  position: absolute;
+  top: 18px;
+  left: 24px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+#product-dialog .back-to-products:hover {
+  color: var(--gold);
+}
+
+/* Pamja në telefona */
+@media (max-width: 700px) {
+  #product-dialog .dialog-image {
+    height: 40vh;
+  }
+
+  #product-dialog > .eyebrow,
+  #product-dialog > h2,
+  #product-dialog > p,
+  #product-dialog > #dialog-options {
+    width: calc(100% - 36px);
+  }
+
+  #product-dialog .dialog-close {
+    top: 12px;
+    right: 12px;
+  }
+}
+
 /* ===== ADD TO CART ===== */
 .product-options {
   margin-top: 14px;
@@ -924,7 +1071,7 @@ h2 em {
 .collection-photo {
   flex: 1;
   min-height: 430px;
-  background: url("images/collection.jpg") center / cover no-repeat;
+  background: url('images/collection.jpg') center / cover no-repeat;
 }
 
 .shop-collections {
@@ -960,7 +1107,7 @@ h2 em {
     rgba(15, 13, 11, 0.82),
     rgba(15, 13, 11, 0.08) 85%
   );
-  content: "";
+  content: '';
 }
 
 .collection-tile span,
@@ -986,23 +1133,23 @@ h2 em {
 }
 
 .all-tile {
-  background-image: url("images/table5.jpg");
+  background-image: url('images/table5.jpg');
 }
 
 .sofa-tile {
-  background-image: url("images/sofa5.jpg");
+  background-image: url('images/sofa5.jpg');
 }
 
 .bed-tile {
-  background-image: url("images/bed4.jpg");
+  background-image: url('images/bed4.jpg');
 }
 
 .table-tile {
-  background-image: url("images/table-noma.jpg");
+  background-image: url('images/table-noma.jpg');
 }
 
 .storage-tile {
-  background-image: url("images/Living-room.jpg");
+  background-image: url('images/Living-room.jpg');
 }
 
 .room-stories {
@@ -1222,7 +1369,7 @@ h2 em {
 }
 
 .login-photo {
-  background-image: url("images/bed12.jpg");
+  background-image: url('images/bed12.jpg');
 }
 
 .account-photo::before {
@@ -1233,7 +1380,7 @@ h2 em {
     rgba(17, 15, 13, 0.75),
     rgba(17, 15, 13, 0.2)
   );
-  content: "";
+  content: '';
 }
 
 .account-photo p {
@@ -1270,7 +1417,7 @@ h2 em {
   font-size: 12px;
 }
 
-.account-form input:not([type="checkbox"]) {
+.account-form input:not([type='checkbox']) {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--line);
@@ -1387,9 +1534,9 @@ h2 em {
   font-size: 12px;
 }
 
-.auth-form input[type="text"],
-.auth-form input[type="email"],
-.auth-form input[type="password"] {
+.auth-form input[type='text'],
+.auth-form input[type='email'],
+.auth-form input[type='password'] {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--line);
