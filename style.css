@@ -933,18 +933,36 @@ h2 em {
 }
 
 #product-dialog .back-to-products {
-  position: absolute;
+  position: fixed;
+  z-index: 3;
   top: 18px;
   left: 24px;
-  color: var(--ink);
+  display: inline-block;
+  padding: 18px 22px;
+  background: var(--gold);
+  color: var(--dark);
+  font-size: 14px;
+  font-weight: 700;
   text-decoration: none;
+  transition: background-color 0.2s ease;
 }
 
 #product-dialog .back-to-products:hover {
+  background: var(--ink);
+}
+
+.product-card .product-details-trigger {
+  background: var(--dark);
   color: var(--gold);
 }
 
-/* Pamja në telefona */
+.product-card .product-details-trigger:hover,
+.product-card .product-details-trigger:focus,
+.product-card .product-details-trigger:active {
+  background: var(--gold);
+  color: var(--dark);
+}
+
 @media (max-width: 700px) {
   #product-dialog .dialog-image {
     height: 40vh;
